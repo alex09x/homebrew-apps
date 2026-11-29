@@ -1,6 +1,6 @@
 cask "tako" do
-  version "0.2.1"
-  sha256 "7b44c5e545f779994430b44a214cc7d2bcd924b65984fb32ece2cb575db7f6fe"
+  version "0.2.2"
+  sha256 "87a12e9aa4f7f4215c64950665480c1ad463e81574b6dcbb262fff565495b591"
 
   url "https://github.com/alex09x/tako/releases/download/v#{version}/Tako-#{version}.dmg"
   name "Tako"
