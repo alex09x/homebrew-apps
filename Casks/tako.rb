@@ -25,4 +25,10 @@ cask "tako" do
     "~/Library/Preferences/com.tako-core.terminal.plist",
     "~/Library/Saved Application State/com.tako-core.terminal.savedState",
   ]
+
+  caveats <<~EOS
+    Open Tako once from Applications before using takoctl, and click Open
+    if macOS asks for confirmation. Until that first launch is approved,
+    macOS holds takoctl before it starts, so a command waits without output.
+  EOS
 end
