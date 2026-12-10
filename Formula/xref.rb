@@ -12,19 +12,19 @@
 class Xref < Formula
   desc "Ultra blazing fast ELF, Mach-O, PE and .NET analysis, pseudo-C, live inspection"
   homepage "https://xrefcode.com"
-  version "0.13.1"
+  version "0.13.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/alex09x/xref/releases/download/v0.13.1/xref-v0.13.1-aarch64-apple-darwin.tar.gz"
-    sha256 "4502af5f5e6cc8692b5eb0bdbaf1307946c1ae7946c5a7c59d9be6aba4691d84"
+    url "https://github.com/alex09x/xref/releases/download/v0.13.2/xref-v0.13.2-aarch64-apple-darwin.tar.gz"
+    sha256 "5b2edfe82baa9a71526ddcd079057c49baa2cafc568911bef65d0ddcae9c9751"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/alex09x/xref/releases/download/v0.13.1/xref-v0.13.1-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "700eaf0de74b042499ed335a00c69bce8b1b24a20de12ed22189915a42764da2"
+    url "https://github.com/alex09x/xref/releases/download/v0.13.2/xref-v0.13.2-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "8bede4fb354e3893a59de8923b8379e613cc17adefa5cdad77e0194a26b45840"
   end
 
   def install
