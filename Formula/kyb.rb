@@ -3,7 +3,7 @@
 # ARTIFACT CONTRACT
 #   This formula installs the prebuilt release asset produced by
 #   scripts/package-macos-arm64.sh — it never builds from source, so it declares
-#   no "rust" dependency and never invokes cargo. The archive holds a single
+#   no "rust" dependency. The archive holds a single
 #   top-level directory with bin/kyb, bin/kyb-server, the complete skills/ tree
 #   (including skills/install.sh), LICENSE, README.md and MANIFEST.txt; the
 #   install block below depends on exactly those paths.
@@ -19,9 +19,9 @@
 class Kyb < Formula
   desc "Shared memory and incident tracker for AI agent fleet"
   homepage "https://github.com/alex09x/kyb"
-  url "https://github.com/alex09x/kyb/releases/download/v0.4.1/kyb-v0.4.1-aarch64-apple-darwin.tar.gz"
-  sha256 "7bc62ff841da44c365f7a8c069e6278ec7862d3e4e1f3cf32321266bed9a78bc"
-  version "0.4.1"
+  url "https://github.com/alex09x/kyb/releases/download/v0.5.0/kyb-v0.5.0-aarch64-apple-darwin.tar.gz"
+  sha256 "583a007c5a44e7c015dcdc4138f847d1689363d3164b519f8b253a95d7fc0f07"
+  version "0.5.0"
   license "MIT"
 
   # Apple Silicon only, by design: the release ships one aarch64-apple-darwin
