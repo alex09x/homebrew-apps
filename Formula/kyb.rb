@@ -19,9 +19,9 @@
 class Kyb < Formula
   desc "Shared memory and incident tracker for AI agent fleet"
   homepage "https://github.com/alex09x/kyb"
-  url "https://github.com/alex09x/kyb/releases/download/v0.9.1/kyb-v0.9.1-aarch64-apple-darwin.tar.gz"
-  sha256 "309d8e663f840e45b6dc65b2ce147d5306929d28dee9dd8b0ab41ffea7dcecb1"
-  version "0.9.1"
+  url "https://github.com/alex09x/kyb/releases/download/v0.9.2/kyb-v0.9.2-aarch64-apple-darwin.tar.gz"
+  sha256 "fc5d2d09b0ce8044fcc7290b8a89b8d96fb918230eda670726f174cd1642d35a"
+  version "0.9.2"
   license "MIT"
 
   # Apple Silicon only, by design: the release ships one aarch64-apple-darwin
