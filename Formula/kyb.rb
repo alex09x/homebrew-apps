@@ -1,3 +1,10 @@
+# KYB (Know Your Business) — Homebrew formula
+# Copyright (c) 2026 Alexander Panasenko
+# Contact: alex@prod.codes
+# Author: https://prod.codes/about/
+# Project: https://github.com/alex09x/kyb
+# SPDX-License-Identifier: MIT
+#
 # Source of truth for Formula/kyb.rb in the alex09x/homebrew-apps tap.
 #
 # ARTIFACT CONTRACT
@@ -19,9 +26,9 @@
 class Kyb < Formula
   desc "Shared memory and incident tracker for AI agent fleet"
   homepage "https://github.com/alex09x/kyb"
-  url "https://github.com/alex09x/kyb/releases/download/v0.9.2/kyb-v0.9.2-aarch64-apple-darwin.tar.gz"
-  sha256 "fc5d2d09b0ce8044fcc7290b8a89b8d96fb918230eda670726f174cd1642d35a"
-  version "0.9.2"
+  url "https://github.com/alex09x/kyb/releases/download/v0.10.0/kyb-v0.10.0-aarch64-apple-darwin.tar.gz"
+  sha256 "3032240d06b59aa249e26733f69810234f3308f82554a6bb40f9b179b0acaba6"
+  version "0.10.0"
   license "MIT"
 
   # Apple Silicon only, by design: the release ships one aarch64-apple-darwin
@@ -32,6 +39,7 @@ class Kyb < Formula
   def install
     bin.install "bin/kyb-server"
     bin.install "bin/kyb"
+    pkgshare.install "share/kyb/bge-base-en-v1.5-int8"
     pkgshare.install "skills"
     pkgshare.install "MANIFEST.txt"
     doc.install "README.md"
@@ -67,5 +75,7 @@ class Kyb < Formula
 
   test do
     assert_match "kyb", shell_output("#{bin}/kyb --help")
+    assert_path_exists pkgshare/"bge-base-en-v1.5-int8/model.onnx"
+    assert_path_exists pkgshare/"bge-base-en-v1.5-int8/tokenizer.json"
   end
 end
