@@ -26,10 +26,10 @@
 class Kyb < Formula
   desc "Shared memory and incident tracker for AI agent fleet"
   homepage "https://github.com/alex09x/kyb"
-  url "https://github.com/alex09x/kyb/releases/download/v0.10.2/kyb-v0.10.2-aarch64-apple-darwin.tar.gz"
-  sha256 "6d95284b6dd14d80ca4f9561d714b9443d66bb450a06c896df1908f1caf464d1"
-  version "0.10.2"
-  license "MIT"
+  url "https://github.com/alex09x/kyb/releases/download/v0.10.3/kyb-v0.10.3-aarch64-apple-darwin.tar.gz"
+  sha256 "606766b2e4e8ea29c4c47b8b70f160c2d9aa58edd6f146d0e52aa112228366fe"
+  version "0.10.3"
+  license all_of: ["MIT", "Apache-2.0"]
 
   # Apple Silicon only, by design: the release ships one aarch64-apple-darwin
   # asset and there is no source build path to fall back to on Intel.
@@ -39,7 +39,7 @@ class Kyb < Formula
   def install
     bin.install "bin/kyb-server"
     bin.install "bin/kyb"
-    pkgshare.install "share/kyb/bge-base-en-v1.5-int8"
+    pkgshare.install "share/kyb/granite-97m-r2-int8"
     pkgshare.install "skills"
     pkgshare.install "MANIFEST.txt"
     doc.install "README.md"
@@ -75,7 +75,8 @@ class Kyb < Formula
 
   test do
     assert_match "kyb", shell_output("#{bin}/kyb --help")
-    assert_path_exists pkgshare/"bge-base-en-v1.5-int8/model.onnx"
-    assert_path_exists pkgshare/"bge-base-en-v1.5-int8/tokenizer.json"
+    assert_path_exists pkgshare/"granite-97m-r2-int8/model.onnx"
+    assert_path_exists pkgshare/"granite-97m-r2-int8/tokenizer.json"
+    assert_path_exists pkgshare/"granite-97m-r2-int8/LICENSE"
   end
 end
