@@ -1,34 +1,34 @@
 class ProdCode < Formula
   desc "Run code navigation and builds on registered workers"
   homepage "https://prod.codes/prod-code/"
-  version "0.6.1"
+  version "0.7.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/alex09x/prod-code/releases/download/v0.6.1/prod-code-aarch64-apple-darwin", using: :nounzip
-    sha256 "2284ebdc0a0673a78734349ec5e7fa927306f90fb54c5db46332ce8043b3561e"
+    url "https://github.com/alex09x/prod-code/releases/download/v0.7.0/prod-code-aarch64-apple-darwin", using: :nounzip
+    sha256 "345fa934e5471d3f2ea1f49bbbf68c0126ea152019cda0c75a144a2ff8cb9327"
     resource "gateway" do
-      url "https://github.com/alex09x/prod-code/releases/download/v0.6.1/prod-code-server-aarch64-apple-darwin", using: :nounzip
-      sha256 "c481f5a2a0b390afe8a8d94be9767e4c8a505c16c9d74834bfc9b57943dbf312"
+      url "https://github.com/alex09x/prod-code/releases/download/v0.7.0/prod-code-server-aarch64-apple-darwin", using: :nounzip
+      sha256 "bb02e5d93cb544478c248159daf766a7fb85097985ea2929900b3923c1232f86"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/alex09x/prod-code/releases/download/v0.6.1/prod-code-x86_64-unknown-linux-gnu", using: :nounzip
-      sha256 "788b2682bcb5586a5f391fdc84b768c4c1d400bce85b2aee367966fd9dee74f6"
+      url "https://github.com/alex09x/prod-code/releases/download/v0.7.0/prod-code-x86_64-unknown-linux-gnu", using: :nounzip
+      sha256 "dede3d9e4f5bcafb7d1fbc2c0d4cc574eee3b2b8aa0efbec96873f168971b658"
       resource "gateway" do
-        url "https://github.com/alex09x/prod-code/releases/download/v0.6.1/prod-code-server-x86_64-unknown-linux-gnu", using: :nounzip
-        sha256 "0828dfdb02d51356ff2d533b4b178ad29d1fd4cff6c4a61298d12e5efd1ce072"
+        url "https://github.com/alex09x/prod-code/releases/download/v0.7.0/prod-code-server-x86_64-unknown-linux-gnu", using: :nounzip
+        sha256 "5af230400c4c47c928ca5d2fbee19dc3e3c5ed285954c15a3d8a4d3806a1d280"
       end
     end
     on_arm do
-      url "https://github.com/alex09x/prod-code/releases/download/v0.6.1/prod-code-aarch64-unknown-linux-gnu", using: :nounzip
-      sha256 "798e9f83dcc42e10e74059a1a6e464aea23f27267ead4eecfbba78526d019102"
+      url "https://github.com/alex09x/prod-code/releases/download/v0.7.0/prod-code-aarch64-unknown-linux-gnu", using: :nounzip
+      sha256 "6f5dfbddd791043b1f2deb0bfc6bd74e5d62248731cc34315a67463514f5b710"
       resource "gateway" do
-        url "https://github.com/alex09x/prod-code/releases/download/v0.6.1/prod-code-server-aarch64-unknown-linux-gnu", using: :nounzip
-        sha256 "324f71c4008a0758107860359ce520c9821ad3eab24f0014432e6965d8442fec"
+        url "https://github.com/alex09x/prod-code/releases/download/v0.7.0/prod-code-server-aarch64-unknown-linux-gnu", using: :nounzip
+        sha256 "a413b8a41eda564f993bb7c30ed7427e9219eca945bfa52da2eaaccb5b97d41e"
       end
     end
   end
