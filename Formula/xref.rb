@@ -12,28 +12,28 @@
 class Xref < Formula
   desc "Ultra blazing fast ELF, Mach-O, PE and .NET analysis, pseudo-C, live inspection"
   homepage "https://xrefcode.com"
-  version "0.14.12"
+  version "0.14.13"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/alex09x/xref/releases/download/v0.14.12/xref-v0.14.12-aarch64-apple-darwin.tar.gz"
-      sha256 "1dd0ea47d3c648db8d6e993f50f6e77e95eec6e8f6446c66b4220e61a38bd5d2"
+      url "https://github.com/alex09x/xref/releases/download/v0.14.13/xref-v0.14.13-aarch64-apple-darwin.tar.gz"
+      sha256 "77851a52e3ec3b13cfd326e474de789217503c42d4bccfadb48ab179d1da9207"
     end
     on_intel do
-      url "https://github.com/alex09x/xref/releases/download/v0.14.12/xref-v0.14.12-x86_64-apple-darwin.tar.gz"
-      sha256 "252d6eeb1c834de41e89e30cb1d36de3e23339d018f5abc942f8f8abb5da46cc"
+      url "https://github.com/alex09x/xref/releases/download/v0.14.13/xref-v0.14.13-x86_64-apple-darwin.tar.gz"
+      sha256 "65bca4733a26b8e0ecdf1c6d63827b985b8cb3250daa94a0fc3ecb3975efebad"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/alex09x/xref/releases/download/v0.14.12/xref-v0.14.12-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f7366d4325a015b0cb8bc896299560fd398d410bb6bc9247b388eff39b9fa2cd"
+      url "https://github.com/alex09x/xref/releases/download/v0.14.13/xref-v0.14.13-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b9eff69a4032841fcabfc66201a132ad6eec713e2d8ae3c740c049c5d2e13615"
     end
     on_arm do
-      url "https://github.com/alex09x/xref/releases/download/v0.14.12/xref-v0.14.12-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "10f7e3cc815f88d363d6d3674a95b9f92ad53854662ecb3b46c22bb8d3f01547"
+      url "https://github.com/alex09x/xref/releases/download/v0.14.13/xref-v0.14.13-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4293c8d008092c4305d90007cc80bddaf8072652c80af84a7c0ae830a5e63ac7"
     end
   end
 
